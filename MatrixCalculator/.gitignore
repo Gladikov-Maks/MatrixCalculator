@@ -1,0 +1,58 @@
+# IDE – JetBrains Rider
+.idea/
+*.sln.iml
+*.user
+*.userosscache
+*.DotSettings.user
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Build results
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.dll
+*.exe
+*.pdb
+*.lib
+
+# NuGet packages
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Test results
+TestResults/
+*.trx
+*.tmp
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Code coverage
+*.coverage
+*.coveragexml
+
+# Publish output
+publish/
+*.Publish.xml
+*.pubxml
